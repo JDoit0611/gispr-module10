@@ -1,0 +1,17 @@
+# ArcGIS Pro leftovers
+*.aprx
+*.atbx
+*.gdb/
+*.lock
+*.aux.xml
+*.ovr
+ImportLog/
+Index/
+GpMessages/
+.backups/
+
+# junk
+.ipynb_checkpoints/
+__pycache__/
+.Rhistory
+.RData
